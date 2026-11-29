@@ -6,8 +6,11 @@ import {
 
 const GITHUB_URL = 'https://github.com/Alisabir4'
 const EMAIL = 'm.alisabir00@gmail.com'
-const DISCUSS_SUBJECT = 'Project Discussion - AI/ML Solutions'
-const DISCUSS_BODY = `Hello Ali,\n\nI would like to discuss a potential project with you.\n\nProject details:\n\n- Project type:\n- Requirements:\n- Expected outcome:\n\nPlease let me know how we can proceed.\n\nThank you.`
+const OPPORTUNITY_SUBJECT = 'Let\'s Discuss an Opportunity'
+const OPPORTUNITY_BODY = `Hello Ali,\n\nI visited your portfolio and would like to connect with you to discuss a potential opportunity.\n\nI would love to discuss further.\n\nBest regards,`
+const OPPORTUNITY_EMAIL_URL = `mailto:${EMAIL}?subject=${encodeURIComponent(OPPORTUNITY_SUBJECT)}&body=${encodeURIComponent(OPPORTUNITY_BODY)}`
+const DISCUSS_SUBJECT = 'Project Discussion'
+const DISCUSS_BODY = `Hello Ali,\n\nI am interested in discussing a project with you.\n\nProject Details:\nProject Type:\nProject Requirements:\nExpected Timeline:\nBudget:\n\nLooking forward to discussing this opportunity.\n\nBest regards,`
 const DISCUSS_EMAIL_URL = `mailto:${EMAIL}?subject=${encodeURIComponent(DISCUSS_SUBJECT)}&body=${encodeURIComponent(DISCUSS_BODY)}`
 const GMAIL_COMPOSE_URL = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(EMAIL)}&su=${encodeURIComponent(DISCUSS_SUBJECT)}&body=${encodeURIComponent(DISCUSS_BODY)}`
 // Add a verified profile URL here when one is available.
@@ -80,12 +83,12 @@ function App() {
           <nav className={`desktop-nav ${menuOpen ? 'is-open' : ''}`} aria-label="Main navigation">
             {navItems.map(([label, id]) => <a key={id} href={`#${id}`} className={active === id ? 'active' : ''} onClick={(e) => { e.preventDefault(); goTo(id) }}>{label}</a>)}
           </nav>
-          <a className="nav-contact" href={`mailto:${EMAIL}`}>Let’s talk <ArrowUpRight size={14} /></a>
+          <a className="nav-contact" href={OPPORTUNITY_EMAIL_URL}>Let’s talk <ArrowUpRight size={14} /></a>
           <button className="menu-toggle" type="button" aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
         </div>
         <nav id="mobile-navigation" className={`mobile-nav ${menuOpen ? 'is-open' : ''}`} aria-label="Mobile navigation" aria-hidden={!menuOpen}>
           {navItems.map(([label, id]) => <a key={id} href={`#${id}`} tabIndex={menuOpen ? 0 : -1} onClick={(e) => { e.preventDefault(); goTo(id) }}>{label}<ArrowUpRight size={16} /></a>)}
-          <a className="mobile-email" href={`mailto:${EMAIL}`} tabIndex={menuOpen ? 0 : -1}>Start a conversation <ArrowUpRight size={16} /></a>
+          <a className="mobile-email" href={OPPORTUNITY_EMAIL_URL} tabIndex={menuOpen ? 0 : -1}>Start a conversation <ArrowUpRight size={16} /></a>
         </nav>
       </header>
 
