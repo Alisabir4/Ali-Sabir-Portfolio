@@ -102,7 +102,7 @@ function App() {
             </div>
             <div className="hero-socials"><a className="github-link" href={GITHUB_URL} target="_blank" rel="noreferrer"><Github size={16} /> GitHub <ArrowUpRight size={13} /></a></div>
           </div>
-          <div className="portrait-frame"><div className="portrait-accent" /><img className="hero-portrait" src="/profile.jpg" alt="Ali Sabir, AI/ML engineer" /><span className="portrait-caption"><span className="tiny-dot" /> ALI SABIR · AI/ML ENGINEER</span></div>
+          <div className="portrait-frame"><div className="portrait-accent" /><img className="hero-portrait" src="/profile.png" alt="Ali Sabir, AI/ML engineer" /><span className="portrait-caption"><span className="tiny-dot" /> ALI SABIR · AI/ML ENGINEER</span></div>
           <div className="hero-foot"><span>01 / INTRODUCTION</span><a href="#about" onClick={(e) => { e.preventDefault(); goTo('about') }}>SCROLL TO EXPLORE <ArrowDown size={13} /></a><span>PAKISTAN · OPEN TO COLLABORATION</span></div>
         </section>
 
