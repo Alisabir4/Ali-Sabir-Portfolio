@@ -1,84 +1,49 @@
-# Ali Sabir | AI/ML Engineer Portfolio
+# Furra-X Technology
 
-Welcome to my personal portfolio repository! This website showcases my technical skills, areas of interest, and work in Artificial Intelligence, Machine Learning, Computer Vision, and AI Automation.
+Responsive company website for Furra-X Technology, built with React, TypeScript, Vite, and React Router. It includes six dedicated pages, an interactive workflow preview, and a portfolio of AI and software projects.
 
-## About Me
+The pages are available at `/`, `/services`, `/solutions`, `/projects`, `/about`, and `/contact`. Each path renders its own page and can be opened or refreshed directly.
 
-I am a Computer Science graduate with a strong interest in building practical AI-powered applications and intelligent software systems. My focus is on developing solutions that combine machine learning, large language models, backend development, and automation.
+## Requirements
 
-I enjoy learning new technologies, solving real-world problems, and turning ideas into working applications.
+- Node.js 20 or later
+- pnpm 9 or later (or npm)
 
-## Technical Skills
-
-- **Programming:** Python
-- **AI & Machine Learning:** Machine Learning, Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG)
-- **Computer Vision:** YOLO, Object Detection, Image and Video Analysis
-- **AI Automation:** AI Agents, n8n Workflows
-- **Backend Development:** FastAPI, REST APIs, JWT Authentication
-- **Tools & Technologies:** Git, GitHub, Docker, Streamlit, SQL, MongoDB
-
-## Areas of Focus
-
-### AI & Generative AI
-Building AI-powered applications using LLMs, document intelligence, semantic search, and RAG-based approaches.
-
-### Computer Vision
-Exploring object detection and image/video analysis using deep learning models and computer vision tools.
-
-### AI Agents & Automation
-Developing workflow automation and AI-assisted systems to reduce repetitive tasks and improve efficiency.
-
-### Backend & AI Integration
-Building APIs and backend services that connect AI models with practical applications.
-
-## Portfolio Website
-
-This repository contains the source code for my personal portfolio website.
-
-**Features**
-- Responsive design for desktop and mobile
-- Dark theme with emerald accents
-- About me and technical skills sections
-- AI/ML and Computer Vision focus areas
-- Contact links
-- GitHub profile link
-
-## Tech Stack
-
-- React
-- Vite
-- JavaScript
-- CSS
-- Lucide React
-
-## Run Locally
-
-### Prerequisites
-- Node.js
-- npm
-
-### Installation
+## Run locally
 
 ```bash
-git clone https://github.com/Alisabir4/Ali-Sabir-Portfolio.git
-cd Ali-Sabir-Portfolio
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
-Open the local URL shown in your terminal to view the website.
+Open the local URL printed by Vite.
 
-### Production Build
+## Configure contact details
+
+Edit `src/config.ts` to set the public business email, LinkedIn URL, and GitHub URL. All public contact details are centralized there.
+
+The Project Inquiry form submits JSON with a POST request to the FormSubmit AJAX endpoint configured in `src/config.ts`. The default endpoint sends inquiries to the company email. To change it, set `VITE_CONTACT_FORM_ENDPOINT` in `.env.local` (see `.env.example`). No API key is required. The page reports success only when the endpoint returns a successful HTTP response with a positive JSON `success` value. FormSubmit may ask the inbox owner to activate a new form the first time it is used; until activation, visitors see an error and can use the email fallback.
+
+## Build
 
 ```bash
-npm run build
+pnpm build
+pnpm preview
 ```
 
-The production-ready files are generated in the `dist` directory.
+The production site is generated in `dist/`.
 
-## Contact
+## Notes
 
-- **GitHub:** [github.com/Alisabir4](https://github.com/Alisabir4)
+- Project cards link only to the three supplied, verified live demo URLs. Other project cards remain preview-only until a verified URL is configured.
+- The interactive workflow examples are illustrative business process concepts; they do not claim customer deployments or results.
+- Three.js and React Three Fiber power a lazy-loaded, low-detail desktop hero scene. On mobile, with reduced-motion settings, or when WebGL is unavailable, a CSS illustration is shown instead.
+- Framer Motion powers section reveals, route transitions, the mobile menu, interactive card tilt, and workflow demonstrations. Motion follows the reduced-motion browser preference.
+- Update `src/config.ts` with real contact and social details before launch.
 
-For project discussions or professional inquiries, feel free to reach out by email.
+## Dependencies
 
+- `@react-three/fiber` and `three` render the optional 3D hero scene.
+- `@types/three` provides Three.js types for the TypeScript scene.
+- `framer-motion` powers motion and interactive transitions.
+- `react-router-dom` handles page routes and in-app navigation.

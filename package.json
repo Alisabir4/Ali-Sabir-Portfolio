@@ -1,23 +1,32 @@
 {
-  "name": "ali-sabir-portfolio",
+  "name": "furra-x-technology",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@react-three/fiber": "^8.18.0",
+    "framer-motion": "^15.0.2",
+    "lucide-react": "0.468.0",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "lucide-react": "0.468.0"
+    "react-router-dom": "6.30.1",
+    "three": "^0.187.0"
   },
   "devDependencies": {
-    "vite": "6.4.1",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@types/three": "^0.187.0",
     "@vitejs/plugin-react": "4.3.4",
-    "tailwindcss": "3.4.17",
+    "autoprefixer": "10.4.20",
     "postcss": "8.5.3",
-    "autoprefixer": "10.4.20"
+    "tailwindcss": "3.4.17",
+    "typescript": "^7.0.2",
+    "vite": "6.4.1"
   }
 }
